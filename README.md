@@ -1,2 +1,10 @@
 # CodHub
 CodHub Nedir?: CodHub, Github'dan Esinlenerek Yapılmış Bir Projedir.
+# Güvenilirlik
+Dosyalarınız Bir Başkası Tarafından Görülemez Ve Local Stroge De Saklanır Tamamen Güvenlidir.
+# CodHub Apk
+Yakında Eklenecek...
+# CodHub Sürüm
+v0.3 Sürümüdür Anonim Giriş Sistemi De Eklene Bilir.
+# Lisans
+Bu Proje MIT LİCENSE İle Korunmaktadır Bu Proje İzinsiz Alınıp Kullanılırsa Hukuki Soruşturma Başlatılır.
